@@ -1,0 +1,178 @@
+<!DOCTYPE html> <!-- Tells the browser this is an HTML5 document -->
+
+<html>
+<head>
+
+    <!-- Title shown in the browser tab -->
+    <title>Q3 Seatwork 2</title>
+
+    <!-- Bootstrap CSS framework for ready-made styles -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet">
+   <link rel="stylesheet" href="sw2.css">
+    
+</head>
+
+<body>
+
+<!-- NAVIGATION BAR -->
+<nav class="navbar navbar-expand-md">
+  <div class="container-fluid">
+
+    <!-- Left side links -->
+    <ul class="navbar-nav">
+      <li class="nav-item">
+        <a class="nav-link" href="#" style="font-size: 20px; color: white;">Shop</a>
+      </li>
+      <li class="nav-item">
+        <a class="nav-link" href="#" style="font-size: 20px; color: white;">Locate</a>
+      </li>
+    </ul>
+
+    <!-- Center Title -->
+    <center>
+      <h1>JojaMart</h1>
+        <h10 style="color: aliceblue;">join us, thrive.</h10>
+    </center>
+
+    <!-- Search Bar -->
+    <form class="d-flex">
+      <input class="form-control me-2" type="text" placeholder="Search">
+      <button class="btn btn-primary" type="button">Search</button>
+    </form>
+
+  </div>
+</nav>
+
+<br>
+
+<!-- BUDGET SECTION -->
+<center>
+<div id="brands">
+
+<audio id="summer" src="summer.mp3"></audio>
+<p>turn on the jukebox! ⬇️</p>
+<input type="image" src="Mini-Jukebox.png"onclick="playAudio()"></button>
+<input type="image" src="Mini-Jukebox_Off.png"onclick="pauseAudio()"></button>
+
+<script>
+  var x = document.getElementById("summer");
+
+  function playAudio() {
+    x.play();
+  }
+
+  function pauseAudio() {
+    x.pause();
+  }
+</script>
+
+  <form>
+    <h3>
+       "If you need cheap, quality seeds, there's no better place than JojaMart!"
+          <br>-Morris
+
+      <img id="laptop" src="junimo.png">
+      <br>
+      Enter your budget and let's find just the right items for you!
+    </h3> 
+
+    <!-- User types budget here -->
+    <input type="text" class="form-control" id="budget" placeholder="Enter here...">
+  </form>
+
+
+</center>
+
+<br>
+<br>
+<br>
+<br>
+<br>
+
+</div>
+<!-- BUTTON SECTION -->
+<div class="container">
+  <div class="row">
+
+    <!-- Brand & Discount Button -->
+    <div>
+      <button id="buttons" class="btn" onclick="showBrand()">
+        Crops
+      </button>
+
+      <!-- Output will appear here -->
+      <div id="brand"></div>
+    </div>
+
+    <!-- Store Location Button -->
+    <div>
+      <button id="buttons" class="btn" onclick="showStore()">
+        Store Location
+      </button>
+
+      <!-- Store info will appear here -->
+      <div id="stores"></div>
+    </div>
+
+  </div>
+</div>
+
+<!-- JAVASCRIPT SECTION -->
+<script>
+
+  // Function runs when Brand & Discounts button is clicked
+  function showBrand(){
+
+    // Get value from input field and convert to number
+    let budget = Number(document.getElementById('budget').value);
+
+    // Compute 20% discount
+    let disc = budget * 0.20;
+
+    // Format discount to 2 decimal places
+    let finalPrice = disc.toFixed(2);
+
+    // Display brands and discount inside "brand" div
+    document.getElementById("brand").innerHTML =
+
+      "<br><b style='color: white;'>In Season:<br>" +
+
+      "<button id='brand_btn' class='btn'>Strawberries</button><br>" +
+
+      "<button id='brand_btn' class='btn'>Rhubarb</button><br>" +
+
+      "<button id='brand_btn' class='btn'>Potatoes</button><br>" +
+
+      "<br><br>You are eligible for: " +
+
+      "<span style='color: red;'><kbd style='font-size: 25px;'>" +
+      finalPrice +
+      "</kbd></span> discount.</b>";
+  }
+
+
+  // Function runs when Store Location button is clicked
+  function showStore(){
+
+    // Insert store information inside "stores" div
+    document.getElementById("stores").innerHTML =
+
+      "<br><img id='villman' src='stardewmap.png' class='img-thumbnail'><br>" +
+
+      "<br><b style='color: white;'>Location:<br>" +
+
+      "<i>Pelican Town, far east side, to the north of the Blacksmith, Open hours are 9:00 AM to 11:00 PM</i><br>";
+  }
+
+</script>
+
+<br><br><br>
+
+<!-- FOOTER -->
+<div class="footer">
+  <hr style="color:white;">
+  <center>&copy; <label style="color:white;">Leona Sophia Domingo</label></center>
+</div>
+
+</body>
+</html>

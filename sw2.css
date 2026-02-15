@@ -1,0 +1,106 @@
+      /* Style for summary tag */
+      summary{
+        background-color: rgb(238, 216, 164);
+      }  
+
+      /* Set fixed height and width for store images */
+      #villman, #silicon, #express{
+          height: 155px;
+          width: 300px;
+      }
+
+      /* Make row display horizontally using flexbox */
+      .row {
+        display: flex;
+        text-align: center;
+      }
+
+      /* Make each div inside row share equal space */
+      .row div {
+        flex: 1; 
+      }
+
+      /* Style for the budget container */
+      #brands{
+        width: 860px;
+        background-color: rgba(235, 188, 87, 0.521); 
+        height: 400px;
+        padding: 20px;
+      }
+
+      /* Body styling */
+      body{
+        font-family: Gill Sans MT;
+        background-image: url('bgsdv.gif');
+        background-size: cover;
+        background-repeat: no-repeat;
+      }
+
+
+      /* Navbar gradient background */
+      .navbar{
+        background-image: linear-gradient(to right, #061f45, #0a60d1);
+      }
+
+      /* Main title styling */
+
+      p{
+        color: white;
+        text-shadow: 2px 2px #484a49;
+      }
+
+
+      h1{
+        color: white;
+        text-shadow: 2px 2px #484a49;
+      }
+
+      h3{
+        color: white;
+        text-shadow: 2px 2px #484a49;
+      }
+
+      /* Main buttons styling */
+      #buttons, #brand_btn{
+        color: white;
+        background-color: #b3ba58; 
+        border: 3px solid rgb(88, 133, 63);
+        border-radius: 20px;
+        width: 300px;
+        font-size: 20px;
+        cursor: pointer;
+      }
+
+      /* Brand buttons smaller font */
+      #brand_btn{
+        font-size: 15px;
+        background-image: url(grass.png);
+      }
+
+      /* Laptop gif size */
+      #laptop{
+        height: 60px;
+        width: 60px;
+      }
+
+      /* Budget input styling */
+      #budget{
+        text-align: center;
+        font-size: 25px;
+        color: #072f70;
+      }
+
+      /* Footer styling */
+      .footer {
+        margin-top: 10%;
+        position: fixed;
+        left: 0;
+        bottom: 0;
+        width: 100%;
+        color: white;
+      }
+
+      /* Bold background */
+      b{
+        background-color: rgb(14, 49, 14);
+      }
